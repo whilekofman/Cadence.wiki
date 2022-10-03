@@ -3,6 +3,8 @@
 
 ### <a href='#'>Check out strkr here!</a>
 
+***
+
 ## <a href='https://github.com/whilekofman/Strkr/wiki/MVP-List'>Mvp List</a>
 ## <a href='https://github.com/whilekofman/Strkr/wiki/Schema'>Schema</a>
 ## <a href='https://github.com/whilekofman/Strkr/wiki/Sample-State'>Sample State</a>
