@@ -1,36 +1,36 @@
 + `/`
     + `Splash`
-+ /login
-    + SessionForm
-+ signup
-    + SessionForm
-+ /ActivityFeed
-    + ActivityIndex
-        + ActivityIndexItem
-+ /users/:userId
-    + ProfileComponent
-    + ActivityIndex
-        + ActivityIndexItem
++ `/login`
+    + `SessionForm`
++ `signup`
+    + `SessionForm`
++ `/ActivityFeed`
+    + `ActivityIndex`
+        + `ActivityIndexItem`
++ `/users/:userId`
+    + `ProfileComponent`
+    + `ActivityIndex`
+        + `ActivityIndexItem`
 
-+ /activity/new
-    + ActivityForm
++ `/activity/new`
+    + `ActivityForm`
 
-+ /Activity/:ActivityId
-    + ActiviyShow
++ `/Activity/:ActivityId`
+    + `ActiviyShow`
 
-+ /Activity/:ActivityId/props
-    + +ActivityPropsIndex
-        + +ActivityPropsIndexItem
++ `/Activity/:ActivityId/props`
+    + `ActivityPropsIndex`
+        + `ActivityPropsIndexItem`
 
 
-+ /Activity/:ActivityId/edit
-    +ChirpForm
++ `/Activity/:ActivityId/edit`
+    + `ActivityForm`
 
-+ /users/:userId/followers
-    + FollowersIndex
-        + FollowersIndexItem
++ `/users/:userId/followers`
+    + `FollowersIndex`
+        + `FollowersIndexItem`
         
 
-+ /users/:userId/following
-    + FollowingIndex
-        + FollowingIndexItem
++ `/users/:userId/following`
+    + `FollowingIndex`
+        + `FollowingIndexItem`
