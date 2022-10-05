@@ -1,12 +1,13 @@
 # Postgres Database Schema
 
 
-## `users/athletes`
+## `users`
 
 | column name       | data type | details                   |
 | :---------------- | :-------: | :------------------------ |
 | `id`              |  integer  | not null, primary key     |
-| `name`            |  string   | not null, indexed, #unique|
+| `fname`           |  string   | not null, indexed         |
+| `lname`           |  string   | not null, indexed         |
 | `email`           |  string   | not null, indexed, unique |
 | `Profile Pic`     | string    | not null, default 'link'  |
 | `Date of Birth`   | date      | not null                  |
@@ -18,7 +19,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 
-- index on `name, #unique: true` 
+- index on `name` 
 - need guidance `#unsure if username/name will have unique constraint.  Strava uses real names in place of usernames`
 - need guidance `users will be called athletes, should be the column name vs (name) or (username), Should the whole users table be called athletes???? `
 - need guidance `add default activity type to users table`
