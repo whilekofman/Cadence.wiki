@@ -59,8 +59,8 @@
                 likerId: 1,
                 activityId: 2
             }
-            
-        }
+        },
+        
         activityComments: {
             1: {
                 id: 1,
