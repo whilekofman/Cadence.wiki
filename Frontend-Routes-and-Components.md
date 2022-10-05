@@ -18,9 +18,17 @@
 + `/Activity/:ActivityId`
     + `ActiviyShow`
 
-+ `/Activity/:ActivityId/props`
-    + `ActivityPropsIndex`
-        + `ActivityPropsIndexItem`
++ `/Activity/:ActivityId/kudos`
+    + `ActivityKudosIndex`
+        + `ActivityKudosIndexItem`
+
++ `/Activity/:ActivityId/comments`
+    + `ActivityCommentsIndex`
+        + `ActivityCommentsIndexItem`
+
++ `/Activity/:ActivityId/comments/kudos`
+    + `ActivityCommentsKudosIndex`
+        + `ActivityCommentsKudosIndexItem`
 
 
 + `/Activity/:ActivityId/edit`
