@@ -4,7 +4,7 @@
         users: {
             1: {
                 id: 1,
-                athlete: 'Eugene Kofman',
+                user: 'Eugene Kofman',
                 },
             2: {
                 id: 2,
@@ -19,17 +19,17 @@
             1: {
                 id: 1,
                 title: 'Evening Run',
-                AthleteId: 1
+                userId: 1
             },
             2: {
                     id: 2,
                     title: 'morning skate',
-                    AthleteId: 3
+                    userId: 3
             },
             3: {
                     id: 3,
                     title: 'wednesday night skate'
-                    AthleteId: 2 
+                    userId: 2 
             }
         },
         
