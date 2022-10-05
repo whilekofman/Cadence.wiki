@@ -22,7 +22,7 @@
             1: {
                 id: 1,
                 title: 'Evening Run',
-                body: 'this one was tough'
+                body: 'this one was tough',
                 type: 'run',
                 giveKudos: '👍',
                 kudosCount: '',
@@ -34,7 +34,7 @@
                 body: '',
                 type: 'skate',
                 giveKudos: '👍',
-                kudosCount: '1',
+                kudosCount: 1,
                 userId: 3
             },
             3: {
@@ -43,7 +43,7 @@
                 body: 'Great turn out tonight',
                 type: 'skate',
                 giveKudos: '👍',
-                kudosCount: '96,
+                kudosCount: 96,
                 userId: 2 
             }
         },
