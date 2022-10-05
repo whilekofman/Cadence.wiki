@@ -24,6 +24,8 @@
                 title: 'Evening Run',
                 body: 'this one was tough'
                 type: 'run'
+                giveKudos: '👍',
+                kudosCount: '',
                 userId: 1
             },
             2: {
@@ -31,13 +33,17 @@
                 title: 'morning skate',
                 body: ''
                 type: 'skate'
+                giveKudos: '👍',
+                kudosCount: '1',
                 userId: 3
             },
             3: {
                 id: 3,
                 title: 'wednesday night skate',
                 body: 'Great turn out tonight'
-                type: 'skate'
+                type: 'skate',
+                giveKudos: '👍',
+                kudosCount: '96,
                 userId: 2 
             }
         },
@@ -87,3 +93,4 @@
         currentUserId: 4 
     }
 }
+```
