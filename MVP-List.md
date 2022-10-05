@@ -12,36 +12,26 @@ Strkr, is a clone of Strava, an applicaiton that combines fitness tracking with 
 
 ### 3. Feature: Activities  (Complete by 10/14/2022, 2 days)
 
-+ Logged in users can Create, edit, show, and see activities index (their own and those they follow)
-
-
-
+- Logged in users can Create, edit, show, and see activities index (their own and those they follow)
 - Logged in users can delete their own activity 
-- Logged in users can edit their own activity (title, description, activity type)
+- Logged in users can add images to activities
 
-### 4. Feature User Show page (Complete by 10/15/2022, 1 days)
+### 4. Feature: Comments (10/15/2022, 1 day) 
+- Logged in users can comment on their own activities and the activities of others
+- Logged in users can edit/delete their own commetns or commetents made by others on their posts
+
+### 5. Feature: Kudos (10/16/2022, 1 day)  
+- Logged in users can give kudos on comments and activities their own and others
+- Logged in users can remove kudos they have left 
+
+
+### 6. Feature User Profile (CRUD) (Complete by 10/19/2022, 3 days)
 
 - Logged in users should have a feed of their own activities 
 - Logged in users should be able to follow other users
 - Logged in users should have a feed of activities from users that they follow
-
-### 5. Feature Activity Show Page (10/16/2022, 1 day)
-
-- Activities to have their own show page
-- Show page to include title, desciption, metrics and map
-- Show page also shows comments, and props
-
-
-### 5. Feature Kudos (10/18/2022, 2 day)
-
-- Logged in users can give props/kudos/likes on activities (their own and others)
-- Logged in users can reply to comments, tag other in comments
-- Loggged in users can delete their comments 
-
-### 6. Feature Edit Account (10/19/2022, 1 day)
-
 - Logged in users should be able to edit their account details / settings 
-- Logged in users should be able to search for other users
 - Logged in users can upload a profile picture
+
 
 ### 7. Production README (10/20/2022, 0.5 days)
