@@ -19,10 +19,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 
-- index on `name` 
-- need guidance `#unsure if username/name will have unique constraint.  Strava uses real names in place of usernames`
-- need guidance `users will be called athletes, should be the column name vs (name) or (username), Should the whole users table be called athletes???? `
-- need guidance `add default activity type to users table`
+- index on `fname, lname` 
 - index on `email, unique: true`
 - index on `session_token, unique: true`
 - `has_many activities, comments, props/kudos/likes, followers, users_they_follow`  
