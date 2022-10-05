@@ -28,7 +28,7 @@
             },
             3: {
                     id: 3,
-                    title: 'wednesday night skate'
+                    title: 'wednesday night skate',
                     userId: 2 
             }
         },
