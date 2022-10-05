@@ -69,7 +69,7 @@
 - `belongs_to author`
 - `belongs_to activity`
 
-## `Props/kudos/likes?`
+## `props`
 
 | column name  | data type | details                        |
 | :----------- | :-------: | :----------------------------- |
