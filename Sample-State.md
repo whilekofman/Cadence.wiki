@@ -33,7 +33,7 @@
             }
         },
         
-        activityProps: {
+        activityKudos: {
             1: {
                 id: 1,
                 userId: 3,
