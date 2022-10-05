@@ -10,10 +10,12 @@ Strkr, is a clone of Strava, an applicaiton that combines fitness tracking with 
 - Users can use a demo login to try the site
 - Users can't see an activity feed, can not comment or like others activities, or post their own without logging on.
 
-### 3. Feature: Post creation/edit  (Complete by 10/14/2022, 2 days)
+### 3. Feature: Activities  (Complete by 10/14/2022, 2 days)
 
+- Create, edit, show and index
+ - Logged in users can post a new activity
 - Logged in users can upload a profile picture
-- Logged in users can post a new activity
+
 - Logged in users can delete their own activity 
 - Logged in users can edit their own activity (title, description, activity type)
 
@@ -30,7 +32,7 @@ Strkr, is a clone of Strava, an applicaiton that combines fitness tracking with 
 - Show page also shows comments, and props
 
 
-### 5. Feature Props/kudos/likes (10/18/2022, 2 day)
+### 5. Feature Kudos (10/18/2022, 2 day)
 
 - Logged in users can give props/kudos/likes on activities (their own and others)
 - Logged in users can reply to comments, tag other in comments
