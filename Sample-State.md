@@ -59,19 +59,19 @@
             1: {
                 id: 1,
                 authorId: 1,
-                activityId: 1
+                activityId: 1,
                 body: 'great effort'
             },
             2: {
                 id: 2,
                 authorId: 2,
-                activityId: 2
+                activityId: 2,
                 body: 'people still skate?'
             }
             3: {
                 id: 3,
                 authorId: 1,
-                activityId: 3
+                activityId: 3,
                 body: 'Is this the one with the big group'
             }
             
@@ -81,10 +81,9 @@
     },
     errors: {
         login: ["Invalid username or Password"],
-        activityForm: ["Activity must have title/type] 
+        activityForm: ["Activity must have title/type"] 
     },
     session: { 
         currentUserId: 4 
     }
 }
-```
