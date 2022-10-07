@@ -1,44 +1,44 @@
 + `/`
-    + `Splash`
+    + `splash`
 + `/login`
-    + `SessionForm`
+    + `sessionForm`
 + `signup`
-    + `SessionForm`
-+ `/ActivityFeed`
-    + `ActivityIndex`
-        + `ActivityIndexItem`
+    + `sessionForm`
++ `/activityFeed`
+    + `activityIndex`
+        + `activityIndexItem`
 + `/users/:userId`
-    + `ProfileComponent`
-    + `ActivityIndex`
-        + `ActivityIndexItem`
+    + `profileComponent`
+    + `activityIndex`
+        + `activityIndexItem`
 
 + `/activity/new`
-    + `ActivityForm`
+    + `activityForm`
 
-+ `/Activity/:ActivityId`
-    + `ActiviyShow`
++ `/Activity/:activityId`
+    + `activiyShow`
 
-+ `/Activity/:ActivityId/kudos`
-    + `ActivityKudosIndex`
-        + `ActivityKudosIndexItem`
++ `/Activity/:activityId/kudos`
+    + `activityKudosIndex`
+        + `activityKudosIndexItem`
 
-+ `/Activity/:ActivityId/comments`
-    + `ActivityCommentsIndex`
-        + `ActivityCommentsIndexItem`
++ `/Activity/:activityId/comments`
+    + `activityCommentsIndex`
+        + `activityCommentsIndexItem`
 
 + `/Activity/:ActivityId/comments/kudos`
-    + `ActivityCommentsKudosIndex`
-        + `ActivityCommentsKudosIndexItem`
+    + `activityCommentsKudosIndex`
+        + `activityCommentsKudosIndexItem`
 
 
-+ `/Activity/:ActivityId/edit`
-    + `ActivityForm`
++ `/Activity/:activityId/edit`
+    + `activityForm`
 
 + `/users/:userId/followers`
-    + `FollowersIndex`
-        + `FollowersIndexItem`
+    + `followersIndex`
+        + `followersIndexItem`
         
 
 + `/users/:userId/following`
-    + `FollowingIndex`
-        + `FollowingIndexItem`
+    + `followingIndex`
+        + `followingIndexItem`
