@@ -1,7 +1,7 @@
-# Welcome to the Strkr wiki!
-### Strkr is a full stack clone of the popular activity tracker and social network Strava.
+# Welcome to the Cadence wiki!
+### Cadence is a full stack clone of the popular activity tracker and social network Cadence.
 
-### <a href='#'>Check out strkr here!</a>
+<a href='#'>Check out Cadence here!</a>
 
 ***
 
